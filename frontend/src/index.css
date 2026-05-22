@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Allura&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --bbr-black: #0A0A0A;
+    --bbr-white: #FFFFFF;
+    --bbr-surface: #FAFAF7;
+    --bbr-cream: #F5F0E8;
+    --bbr-cream-strong: #EFE8DA;
+    --bbr-gold: #B8922A;
+    --bbr-gold-hover: #D4AF37;
+    --bbr-text: #0A0A0A;
+    --bbr-text-70: rgba(10, 10, 10, 0.7);
+    --bbr-text-50: rgba(10, 10, 10, 0.5);
+    --bbr-text-30: rgba(10, 10, 10, 0.3);
+    --bbr-border: rgba(10, 10, 10, 0.1);
+    --bbr-gold-30: rgba(184, 146, 42, 0.3);
+    --bbr-gold-15: rgba(184, 146, 42, 0.15);
+}
+
+html, body, #root {
+    background-color: var(--bbr-white);
+    color: var(--bbr-text);
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: 0.01em;
+}
+
+::selection {
+    background: var(--bbr-gold);
+    color: var(--bbr-white);
+}
+
+.font-serif {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 200;
+    letter-spacing: -0.01em;
+}
+
+.font-display-serif {
+    font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+    font-weight: 500;
+    letter-spacing: 0.005em;
+}
+
+.font-body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.text-gold { color: var(--bbr-gold); }
+.bg-bbr-cream { background-color: var(--bbr-cream); }
+.border-gold { border-color: var(--bbr-gold); }
+.border-gold-30 { border-color: var(--bbr-gold-30); }
+
+.gold-divider {
+    height: 1px;
+    width: 64px;
+    background: linear-gradient(90deg, transparent, var(--bbr-gold), transparent);
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 0 0% 4%;
+        --card: 0 0% 100%;
+        --card-foreground: 0 0% 4%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 4%;
+        --primary: 0 0% 9%;
+        --primary-foreground: 0 0% 98%;
+        --secondary: 35 33% 95%;
+        --secondary-foreground: 0 0% 9%;
+        --muted: 35 33% 95%;
+        --muted-foreground: 0 0% 40%;
+        --accent: 41 64% 44%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 75% 50%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 0 0% 90%;
+        --input: 0 0% 92%;
+        --ring: 41 64% 44%;
+        --radius: 0.25rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* Calendar styling for the white theme */
+.rdp-day_selected,
+.rdp-day_selected:focus-visible,
+.rdp-day_selected:hover {
+    background-color: var(--bbr-gold) !important;
+    color: var(--bbr-white) !important;
+}

@@ -1,0 +1,84 @@
+.App {
+    min-height: 100vh;
+    background-color: var(--bbr-white);
+    color: var(--bbr-text);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bbr-white);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(184, 146, 42, 0.3);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--bbr-gold);
+}
+
+.btn-gold {
+    position: relative;
+    overflow: hidden;
+    background: var(--bbr-gold);
+    color: var(--bbr-white);
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 0.9rem 2.25rem;
+    font-size: 0.78rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: 1px solid var(--bbr-gold);
+}
+.btn-gold:hover {
+    background: var(--bbr-gold-hover);
+    transform: translateY(-1px);
+}
+.btn-gold:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-ghost-gold {
+    background: transparent;
+    color: var(--bbr-gold);
+    border: 1px solid var(--bbr-gold);
+    padding: 0.85rem 2rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.btn-ghost-gold:hover {
+    background: rgba(184, 146, 42, 0.08);
+}
+
+.input-luxury {
+    background: var(--bbr-white);
+    border: 1px solid var(--bbr-border);
+    color: var(--bbr-text);
+    padding: 0.85rem 1rem;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 0.9rem;
+    transition: border-color 0.3s ease;
+}
+.input-luxury:focus {
+    outline: none;
+    border-color: var(--bbr-gold);
+}
+
+.label-luxury {
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--bbr-gold);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+}
